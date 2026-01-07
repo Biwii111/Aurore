@@ -562,9 +562,8 @@ footer {
         border: none;
     }
 
-    .contact-rapide .bouton {
+    .contact-rapide {
         display: none;
-        /* On cache le bouton tel sur mobile pour simplifier */
     }
 
     .hero-contenu {
