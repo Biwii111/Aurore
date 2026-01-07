@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurore - Réinsertion & Hébergement</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <div class="conteneur navigation">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Images/logo.webp" alt="Logo Aurore">
+                </a>
+            </div>
+
+            <button class="burger-menu" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="mission.html">Mission</a></li>
+                    <li><a href="services.html">Nos Services</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="contact-rapide">
+                <a href="tel:0123456789" class="bouton"><i class="fa-solid fa-phone"></i> 01 23 45 67 89</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section Principale (Hero) -->
+    <section class="hero fond-gris">
+        <div class="conteneur hero-contenu">
+            <div class="hero-texte">
+                <span class="badge">Association d'aide sociale</span>
+                <h1>Ensemble, construisons un <span class="texte-colore">avenir meilleur</span></h1>
+                <p>Aurore accompagne les personnes en difficulté vers l'autonomie à travers l'hébergement, le soin et
+                    l'insertion professionnelle.</p>
+
+                <div class="boutons-hero">
+                    <a href="contact.html" class="bouton">Demander de l'aide</a>
+                    <a href="mission.html" class="bouton bouton-secondaire">En savoir plus</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="Images/Foule.webp" alt="Foule réunie">
+                <!-- Décoration style boîtes flottantes (simplifié en HTML) -->
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistiques Flottantes -->
+    <section class="stats-flottantes">
+        <div class="conteneur">
+            <div class="grille-4 stats-container">
+                <div class="stat-item">
+                    <div class="icon-carre rose"><i class="fa-solid fa-users"></i></div>
+                    <h3>500+</h3>
+                    <p>Personnes accompagnées</p>
+                </div>
+                <div class="stat-item">
+                    <div class="icon-carre orange"><i class="fa-solid fa-bed"></i></div>
+                    <h3>12</h3>
+                    <p>Centres d'hébergement</p>
+                </div>
+                <div class="stat-item">
+                    <div class="icon-carre vert"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>85%</h3>
+                    <p>Taux de réussite</p>
+                </div>
+                <div class="stat-item">
+                    <div class="icon-carre violet"><i class="fa-solid fa-calendar"></i></div>
+                    <h3>30</h3>
+                    <p>Années d'expérience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notre Mission -->
+    <section class="section">
+        <div class="conteneur">
+            <div class="titre-centre">
+                <h2>Notre Mission</h2>
+                <p>Aurore œuvre chaque jour pour offrir un accompagnement global et humain.</p>
+            </div>
+            <div class="grille-4">
+                <div class="carte hover-scale">
+                    <div class="icon-carre rose"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <h3>Accompagnement</h3>
+                    <p>Un suivi individuel adapté à chaque situation pour garantir la réussite du parcours.</p>
+                </div>
+                <div class="carte hover-scale">
+                    <div class="icon-carre orange"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h3>Hébergement</h3>
+                    <p>Des solutions immédiates et sécurisées pour les personnes en situation de précarité.</p>
+                </div>
+                <div class="carte hover-scale">
+                    <div class="icon-carre vert"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Insertion</h3>
+                    <p>Formations, ateliers et accompagnement vers l'emploi pour favoriser l'autonomie.</p>
+                </div>
+                <div class="carte hover-scale">
+                    <div class="icon-carre violet"><i class="fa-solid fa-people-group"></i></div>
+                    <h3>Lien social</h3>
+                    <p>Recréer du lien social et faciliter la réintégration dans la vie en collectivité.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos Services (Onglets) -->
+    <section class="section fond-gris">
+        <div class="conteneur">
+            <div class="titre-centre">
+                <h2>Nos Services</h2>
+                <p>Des solutions adaptées à chaque situation.</p>
+            </div>
+
+            <!-- Onglets Boutons -->
+            <div class="services-tabs-container">
+                <button class="tab-btn active" data-tab="hebergement">
+                    <i class="fa-solid fa-bed"></i> Hébergement
+                </button>
+                <button class="tab-btn" data-tab="soin">
+                    <i class="fa-solid fa-heart-pulse"></i> Soin & Santé
+                </button>
+                <button class="tab-btn" data-tab="insertion">
+                    <i class="fa-solid fa-briefcase"></i> Insertion
+                </button>
+            </div>
+
+            <!-- Contenu Onglet 1: Hébergement -->
+            <div class="tab-content active" id="hebergement">
+                <div class="tab-info">
+                    <div class="icon-carre rose mb-4"><i class="fa-solid fa-house"></i></div>
+                    <h3>Hébergement d'urgence</h3>
+                    <p>Accueil immédiat et inconditionnel pour toute personne en situation de détresse sociale.</p>
+                    <ul class="liste-puce">
+                        <li><i class="fa-solid fa-check"></i> Mise à l'abri 24h/24</li>
+                        <li><i class="fa-solid fa-check"></i> Centres de stabilisation</li>
+                        <li><i class="fa-solid fa-check"></i> Logement accompagné</li>
+                    </ul>
+                </div>
+                <div class="tab-details">
+                    <div class="detail-row">
+                        <span>Disponibilité</span>
+                        <strong>24h/24, 7j/7</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Durée moyenne</span>
+                        <strong>Quelques mois</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Type</span>
+                        <strong>Collectif & Individuel</strong>
+                    </div>
+                    <a href="services.html" class="bouton bouton-full">En savoir plus</a>
+                </div>
+            </div>
+
+            <!-- Contenu Onglet 2: Soin -->
+            <div class="tab-content" id="soin">
+                <div class="tab-info" style="background-color: #f0fdf4;"> <!-- Vert clair -->
+                    <div class="icon-carre vert mb-4"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3>Soin & Santé</h3>
+                    <p>Faciliter l'accès aux soins pour tous, condition indispensable à la réinsertion.</p>
+                    <ul class="liste-puce">
+                        <li><i class="fa-solid fa-check"></i> Lits Halte Soins Santé</li>
+                        <li><i class="fa-solid fa-check"></i> Soutien psychologique</li>
+                        <li><i class="fa-solid fa-check"></i> Addictologie</li>
+                    </ul>
+                </div>
+                <div class="tab-details">
+                    <div class="detail-row">
+                        <span>Public</span>
+                        <strong>Tout public</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Accès</span>
+                        <strong>Inconditionnel</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Suivi</span>
+                        <strong>Médical & Social</strong>
+                    </div>
+                    <a href="services.html" class="bouton bouton-full">En savoir plus</a>
+                </div>
+            </div>
+
+            <!-- Contenu Onglet 3: Insertion -->
+            <div class="tab-content" id="insertion">
+                <div class="tab-info" style="background-color: #f5f3ff;"> <!-- Violet clair -->
+                    <div class="icon-carre violet mb-4"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Insertion & Emploi</h3>
+                    <p>Retrouver une activité professionnelle, levier puissant d'autonomie.</p>
+                    <ul class="liste-puce">
+                        <li><i class="fa-solid fa-check"></i> Chantiers d'insertion</li>
+                        <li><i class="fa-solid fa-check"></i> Formation professionnelle</li>
+                        <li><i class="fa-solid fa-check"></i> Coaching emploi</li>
+                    </ul>
+                </div>
+                <div class="tab-details">
+                    <div class="detail-row">
+                        <span>Objectif</span>
+                        <strong>Emploi durable</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Types</span>
+                        <strong>CDDI, Formation</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Accompagnement</span>
+                        <strong>Personnalisé</strong>
+                    </div>
+                    <a href="services.html" class="bouton bouton-full">En savoir plus</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- À propos d'Aurore -->
+    <section class="section">
+        <div class="conteneur">
+            <div class="grille-2">
+                <div class="image-wrapper">
+                    <img src="Images/HLM.webp" alt="Immeuble Aurore" class="img-arrondie">
+                </div>
+                <div class="contenu-texte">
+                    <h2>À propos d'Aurore</h2>
+                    <p>Fondée il y a plus de 150 ans, <strong>Aurore</strong> est une association reconnue d'utilité
+                        publique. Notre action s'articule autour de l'hébergement, du soin et de l'insertion.</p>
+                    <p style="margin-top: 1rem;">Avec <strong>12 centres</strong> et une équipe dévouée, nous
+                        accompagnons chaque année plus de 500 personnes.</p>
+
+                    <div class="stats-mini-grid"
+                        style="margin-top: 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="stat-box rose-bg"
+                            style="padding: 1.5rem; background: var(--couleur-primaire); color: white; border-radius: 1rem;">
+                            <span style="font-size: 2rem; font-weight: bold; display: block;">30+</span>
+                            <span style="font-size: 0.9rem;">Années d'engagement</span>
+                        </div>
+                        <div class="stat-box vert-bg"
+                            style="padding: 1.5rem; background: #22c55e; color: white; border-radius: 1rem;">
+                            <span style="font-size: 2rem; font-weight: bold; display: block;">120+</span>
+                            <span style="font-size: 0.9rem;">Professionnels</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="citation-section">
+        <div class="conteneur">
+            <i class="fa-solid fa-quote-left" style="font-size: 3rem; margin-bottom: 2rem; opacity: 0.5;"></i>
+            <h2>"Grâce à Aurore, j'ai pu retrouver un logement stable. L'équipe m'a accompagnée à chaque étape avec
+                bienveillance."</h2>
+            <p style="margin-top: 2rem; font-weight: bold;">— Marie L., ancienne résidente</p>
+        </div>
+    </section>
+
+    <!-- Contact & Urgence (NOUVEAU - Section Finale) -->
+    <section class="section contact-section-home">
+        <div class="conteneur">
+            <div class="titre-centre">
+                <h2>Besoin d'aide ?</h2>
+                <p>Nous sommes là pour vous écouter.</p>
+            </div>
+            <div class="contact-grid-home">
+                <!-- Info et Urgence -->
+                <div>
+                    <div class="info-item">
+                        <div class="info-icon-circle bg-rose"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <span class="text-gris">Urgence 24h/24</span>
+                            <h3>01 23 45 67 89</h3>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon-circle bg-orange"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <span class="text-gris">Email</span>
+                            <h3>contact@aurore.asso.fr</h3>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon-circle bg-teal"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <span class="text-gris">Siège social</span>
+                            <h3>34 boulevard de Sébastopol<br>75004 Paris</h3>
+                        </div>
+                    </div>
+
+                    <div
+                        style="background-color: #fffbeb; border-left: 4px solid #f59e0b; padding: 1.5rem; border-radius: 0 1rem 1rem 0; margin-top: 2rem;">
+                        <p style="color: #92400e;"><strong>Urgence ?</strong> En cas de danger immédiat, appelez le 115
+                            ou nos services d'urgence.</p>
+                    </div>
+                </div>
+
+                <!-- Formulaire -->
+                <div class="form-card"
+                    style="background: white; padding: 2.5rem; border-radius: 2rem; border: 1px solid #f3f4f6; box-shadow: 0 10px 25px rgba(0,0,0,0.05);">
+                    <h3 style="margin-bottom: 2rem;">Envoyez-nous un message</h3>
+                    <form>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Nom complet</label>
+                            <input type="text" placeholder="Votre nom"
+                                style="width: 100%; padding: 1rem; border-radius: 0.75rem; border: 1px solid #e5e7eb; background: #f9fafb;">
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Email</label>
+                            <input type="email" placeholder="votre@email.com"
+                                style="width: 100%; padding: 1rem; border-radius: 0.75rem; border: 1px solid #e5e7eb; background: #f9fafb;">
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Message</label>
+                            <textarea rows="4" placeholder="Votre demande..."
+                                style="width: 100%; padding: 1rem; border-radius: 0.75rem; border: 1px solid #e5e7eb; background: #f9fafb; resize: none;"></textarea>
+                        </div>
+                        <button type="button" class="bouton bouton-full">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="conteneur">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h4>Association Aurore</h4>
+                    <p>Œuvrant pour l'insertion sociale et professionnelle depuis 1871.</p>
+                    <div style="margin-top: 20px; display: flex; gap: 10px;">
+                        <a href="#"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter fa-lg"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>L'Association</h4>
+                    <ul>
+                        <li><a href="mission.html">Notre histoire</a></li>
+                        <li><a href="mission.html">Nos missions</a></li>
+                        <li><a href="about.html">Gouvernance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Agir</h4>
+                    <ul>
+                        <li><a href="contact.html">Faire un don</a></li>
+                        <li><a href="contact.html">Devenir bénévole</a></li>
+                        <li><a href="contact.html">Mécénat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> 34 boulevard de Sébastopol, 75004 Paris</li>
+                        <li><i class="fa-solid fa-phone"></i> 01 40 27 08 88</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Association Aurore. Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

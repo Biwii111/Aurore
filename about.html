@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Aurore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+
+<body>
+
+    <header>
+        <div class="conteneur navigation">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="Images/logo.webp" alt="Logo Aurore">
+                </a>
+            </div>
+            <button class="burger-menu" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="menu">
+                <ul>
+                    <li><a href="mission.html">Mission</a></li>
+                    <li><a href="services.html">Nos Services</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="contact-rapide">
+                <a href="tel:0123456789" class="bouton"><i class="fa-solid fa-phone"></i> 01 23 45 67 89</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Le mot du Président -->
+    <section class="section" style="padding-top: 120px;">
+        <div class="conteneur">
+            <div class="mot-president">
+                <div class="president-img">
+                    <img src="Images/Team_President.webp" alt="Président">
+                </div>
+                <div class="president-txt">
+                    <h2>Le mot du Président</h2>
+                    <p class="citation-president">"Face aux défis sociaux, notre mission d'accueil est plus que jamais
+                        essentielle."</p>
+                    <p>Depuis 1871, l'association Aurore innove pour adapter ses réponses aux besoins de chacun. Nous
+                        portons haut nos valeurs de solidarité.</p>
+                    <br>
+                    <strong>Pierre Durand</strong><br>
+                    <span style="color: #666;">Président de l'Association Aurore</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chiffres Clés (Barre Rouge) -->
+    <section class="stats-bar" style="background-color: var(--couleur-primaire);">
+        <div class="conteneur">
+            <div class="grille-4">
+                <div style="text-align: center;">
+                    <h3 style="color: white;">1871</h3>
+                    <p style="color: white;">Date de création</p>
+                </div>
+                <div style="text-align: center;">
+                    <h3 style="color: white;">2 000+</h3>
+                    <p style="color: white;">Salariés engagés</p>
+                </div>
+                <div style="text-align: center;">
+                    <h3 style="color: white;">50k</h3>
+                    <p style="color: white;">Personnes aidées/an</p>
+                </div>
+                <div style="text-align: center;">
+                    <h3 style="color: white;">250</h3>
+                    <p style="color: white;">Dispositifs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notre Histoire (Timeline) -->
+    <section class="section fond-gris">
+        <div class="conteneur">
+            <div class="titre-centre">
+                <h2>Notre Histoire</h2>
+                <p>Plus d'un siècle d'engagement.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="annee">1871</span>
+                    <h3>Fondation de l'Association</h3>
+                    <p>Création de l'œuvre pour venir en aide aux libérés de prison.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="annee">1950</span>
+                    <h3>Reconnaissance d'Utilité Publique</h3>
+                    <p>L'État reconnaît l'importance de nos actions sociales.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="annee">1990</span>
+                    <h3>Diversification</h3>
+                    <p>Ouverture des premiers centres d'hébergement d'urgence.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="annee">2010</span>
+                    <h3>Croissance</h3>
+                    <p>Fusion avec plusieurs associations pour renforcer notre maillage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notre Gouvernance -->
+    <section class="section">
+        <div class="conteneur">
+            <div class="titre-centre">
+                <h2>Notre Gouvernance</h2>
+                <p>Une équipe engagée.</p>
+            </div>
+            <div class="grille-3">
+                <div class="team-member">
+                    <img src="Images/Team_Director.webp" alt="Directeur">
+                    <h3>Florian Guyot</h3>
+                    <span class="role">Directeur Général</span>
+                </div>
+                <div class="team-member">
+                    <img src="Images/Team_President.webp" alt="Président">
+                    <h3>Pierre Durand</h3>
+                    <span class="role">Président du CA</span>
+                </div>
+                <div class="team-member">
+                    <img src="Images/Team_Secretary.webp" alt="Secrétaire">
+                    <h3>Sophie Martin</h3>
+                    <span class="role">Secrétaire Générale</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos Implantations (Map) -->
+    <section class="section fond-gris">
+        <div class="conteneur">
+            <div class="titre-centre">
+                <h2>Nos Implantations</h2>
+            </div>
+            <div class="grille-2">
+                <div>
+                    <p style="margin-bottom: 20px;">Présente principalement en Île-de-France, l'association développe
+                        également ses actions en régions.</p>
+                    <ul class="liste-puce">
+                        <li><i class="fa-solid fa-location-dot" style="color: #e11d48;"></i> Île-de-France (Siège)</li>
+                        <li><i class="fa-solid fa-location-dot" style="color: #3b82f6;"></i> Nouvelle-Aquitaine</li>
+                        <li><i class="fa-solid fa-location-dot" style="color: #22c55e;"></i> Occitanie</li>
+                        <li><i class="fa-solid fa-location-dot" style="color: #eab308;"></i> Centre-Val de Loire</li>
+                    </ul>
+                </div>
+                <div
+                    style="height: 400px; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
+                    <div id="map" style="width: 100%; height: 100%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="conteneur">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h4>Association Aurore</h4>
+                    <p>Œuvrant pour l'insertion sociale et professionnelle depuis 1871.</p>
+                    <div style="margin-top: 20px; display: flex; gap: 10px;">
+                        <a href="#"><i class="fa-brands fa-facebook fa-lg"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter fa-lg"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin fa-lg"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>L'Association</h4>
+                    <ul>
+                        <li><a href="mission.html">Notre histoire</a></li>
+                        <li><a href="mission.html">Nos missions</a></li>
+                        <li><a href="about.html">Gouvernance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Agir</h4>
+                    <ul>
+                        <li><a href="contact.html">Faire un don</a></li>
+                        <li><a href="contact.html">Devenir bénévole</a></li>
+                        <li><a href="contact.html">Mécénat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> 34 boulevard de Sébastopol, 75004 Paris</li>
+                        <li><i class="fa-solid fa-phone"></i> 01 40 27 08 88</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Association Aurore. Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
